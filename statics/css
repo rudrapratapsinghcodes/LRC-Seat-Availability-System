@@ -1,1 +1,582 @@
 
+/* ==========================================
+   LRC SEAT AVAILABILITY SYSTEM
+   Theme: Beige & Sage Green
+========================================== */
+
+
+/* 1. GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 2. BODY */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2EDE3;
+    color: #344B3B;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* 3. HEADER */
+
+header {
+    background-color: #344B3B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #A8B9A0;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    color: #DCE4D7;
+    font-size: 18px;
+}
+
+
+/* 4. MAIN CONTAINER */
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+
+/* 5. ALL SECTIONS */
+
+section {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE4D7;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(52, 75, 59, 0.06);
+    transition: box-shadow 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 7px 18px rgba(52, 75, 59, 0.10);
+}
+
+section h2 {
+    color: #344B3B;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+section p {
+    color: #697568;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+
+/* 6. BUTTONS */
+
+button {
+    background-color: #789078;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #5F795F;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:focus-visible {
+    outline: 3px solid #A8B9A0;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* 7. STUDENT LOGIN SECTION */
+
+.login-section {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.login-section h2,
+.login-section > p {
+    text-align: center;
+}
+
+
+/* FORM GROUPS */
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #344B3B;
+    font-weight: bold;
+}
+
+
+/* INPUT FIELDS */
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    background-color: #F8F6F0;
+    color: #344B3B;
+    border: 1px solid #DCE4D7;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #789078;
+    box-shadow: 0 0 0 3px rgba(120, 144, 120, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #9A9F96;
+}
+
+
+/* LOGIN BUTTON */
+
+.login-section button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+
+/* 8. WELCOME SECTION */
+
+#welcome-section {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    text-align: center;
+    background-color: #E8EEE4;
+    border: 1px solid #A8B9A0;
+}
+
+#welcome-section h2 {
+    color: #344B3B;
+}
+
+#welcome-name {
+    color: #789078;
+    font-weight: bold;
+}
+
+
+/* 9. HOMEPAGE */
+
+.Seat-Selection {
+    text-align: center;
+}
+
+.Seat-Selection h2 {
+    margin-bottom: 20px;
+}
+
+
+/* HOMEPAGE BUTTONS */
+
+.Seat-Selection button {
+    width: 100%;
+    max-width: 350px;
+    margin: 8px auto;
+    display: block;
+}
+
+
+/* 10. FLOOR SELECTION */
+
+.floor-section {
+    text-align: center;
+}
+
+.floor-option {
+    min-width: 180px;
+    margin: 10px;
+}
+
+.floor-option.active-floor {
+    background-color: #344B3B;
+    border: 2px solid #A8B9A0;
+}
+
+
+/* 11. SEAT INFORMATION / LEGEND */
+
+.Seat-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+
+/* AVAILABLE SEATS LEGEND */
+
+.availability {
+    color: #477B54;
+    font-weight: bold;
+}
+
+.availability::before {
+    content: "● ";
+    font-size: 18px;
+}
+
+
+/* BOOKED SEATS LEGEND */
+
+.booked {
+    color: #C65D59;
+    font-weight: bold;
+}
+
+.booked::before {
+    content: "● ";
+    font-size: 18px;
+}
+
+
+/* 12. BOOKING SECTION */
+
+.booking-section,
+#booking-page {
+    text-align: center;
+}
+
+.booking-section input,
+.booking-section select,
+#booking-page input,
+#booking-page select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto 20px;
+    padding: 12px;
+    border: 1px solid #DCE4D7;
+    border-radius: 8px;
+    background-color: #F8F6F0;
+    color: #344B3B;
+    font-size: 15px;
+}
+
+.booking-section input:focus,
+.booking-section select:focus,
+#booking-page input:focus,
+#booking-page select:focus {
+    outline: none;
+    border-color: #789078;
+    box-shadow: 0 0 0 3px rgba(120, 144, 120, 0.15);
+}
+
+
+/* 13. MY BOOKINGS SECTION */
+
+.history-section {
+    text-align: center;
+}
+
+.history-section p {
+    margin-bottom: 18px;
+}
+
+#my-bookings-list {
+    list-style: none;
+    margin: 20px 0;
+    text-align: left;
+}
+
+#my-bookings-list li {
+    background-color: #F2EDE3;
+    border: 1px solid #DCE4D7;
+    border-left: 5px solid #789078;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+    color: #344B3B;
+}
+
+
+/* 14. PAGE STYLING */
+
+#floor-page,
+#seat-page,
+#booking-page,
+#bookings-page {
+    text-align: center;
+}
+
+
+/* 15. DYNAMIC SEATING LAYOUT */
+
+#seat-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+
+/* INDIVIDUAL SEATING ZONES */
+
+.seating-zone {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE4D7;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 10px rgba(52, 75, 59, 0.05);
+}
+
+.seating-zone h3 {
+    color: #344B3B;
+    font-size: 20px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #DCE4D7;
+    padding-bottom: 10px;
+}
+
+
+/* TABLE CONTAINER */
+
+.table-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+
+/* INDIVIDUAL TABLE CARDS */
+
+.table-card {
+    background-color: #F2EDE3;
+    border: 1px solid #DCE4D7;
+    border-radius: 10px;
+    padding: 15px 10px;
+    text-align: center;
+    transition: box-shadow 0.2s ease;
+}
+
+.table-card:hover {
+    box-shadow: 0 4px 10px rgba(52, 75, 59, 0.10);
+}
+
+.table-card h4 {
+    color: #344B3B;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* AVAILABLE SEAT BUTTONS */
+
+.available-seat {
+    display: inline-block;
+    width: auto;
+    background-color: #DCE4D7;
+    color: #344B3B;
+    border: 1px solid #A8B9A0;
+    border-radius: 7px;
+    padding: 9px 12px;
+    margin: 4px;
+    font-size: 13px;
+    min-width: 65px;
+}
+
+.available-seat:hover {
+    background-color: #A8B9A0;
+    color: #344B3B;
+}
+
+
+/* SELECTED SEAT */
+
+.available-seat.selected-seat {
+    background-color: #789078;
+    color: #FFFFFF;
+    border: 2px solid #344B3B;
+}
+
+
+/* BOOKED SEAT */
+
+.booked-seat {
+    display: inline-block;
+    width: auto;
+    background-color: #F2D6D3;
+    color: #963F3A;
+    border: 1px solid #D99B95;
+    border-radius: 7px;
+    padding: 9px 12px;
+    margin: 4px;
+    font-size: 13px;
+    cursor: not-allowed;
+}
+
+
+/* SELECTED SEAT INFORMATION */
+
+#selected-seat {
+    color: #344B3B;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+/* 16. NAVIGATION BUTTONS */
+
+.floor-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.floor-navigation button {
+    min-width: 150px;
+}
+
+
+/* 17. RESPONSIVE DESIGN - TABLETS */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 23px;
+    }
+
+    .table-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .seating-zone {
+        padding: 17px;
+    }
+
+}
+
+
+/* 18. RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    section p {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        padding: 13px;
+    }
+
+    .Seat-info {
+        gap: 15px;
+    }
+
+    .table-container {
+        grid-template-columns: 1fr;
+    }
+
+    .seating-zone h3 {
+        font-size: 17px;
+    }
+
+    .table-card {
+        padding: 12px;
+    }
+
+    .available-seat,
+    .booked-seat {
+        width: auto;
+        padding: 10px;
+    }
+
+    .floor-navigation {
+        flex-direction: column;
+    }
+
+    .floor-option {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+}
+
