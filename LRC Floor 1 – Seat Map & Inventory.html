@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LRC Floor 1 – Seat Map &amp; Inventory</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mut:#6b6a63;--line:#dedcd3;--free:#e3f1e6;--freeb:#4a9a5f;--book:#d9d7cf;--sel:#2b59c3;--acc:#2b59c3}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16171a;--card:#1f2125;--ink:#ecebe6;--mut:#9a998f;--line:#35373d;--free:#1f3a2a;--freeb:#5fb97a;--book:#33353b;--sel:#6b92f0;--acc:#6b92f0}}
+:root[data-theme="dark"]{--bg:#16171a;--card:#1f2125;--ink:#ecebe6;--mut:#9a998f;--line:#35373d;--free:#1f3a2a;--freeb:#5fb97a;--book:#33353b;--sel:#6b92f0;--acc:#6b92f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px 16px 90px}
+h1{font-size:1.35rem;margin:0 0 2px}h2{font-size:1.05rem;margin:0}
+.sub{color:var(--mut);margin:0 0 14px}
+.tabs{display:flex;gap:6px;margin:12px 0}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:8px;cursor:pointer;font:inherit}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--mut);font-size:.85rem;margin-bottom:10px}
+.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;vertical-align:-2px;margin-right:5px;border:1.5px solid var(--freeb);background:var(--free)}
+.legend i.b{background:var(--book);border-color:var(--book)}.legend i.s{background:var(--sel);border-color:var(--sel)}
+.zone{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.zone header{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.zone header span{color:var(--mut);font-size:.82rem}
+.grp{margin:10px 0 2px;font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.units{display:flex;flex-wrap:wrap;gap:8px}
+.unit{border:1px dashed var(--line);border-radius:8px;padding:5px 6px;background:var(--bg)}
+.unit small{display:block;font-size:.68rem;color:var(--mut);margin-bottom:3px;white-space:nowrap}
+.seats{display:grid;gap:3px}
+.s{width:26px;height:26px;border-radius:5px 5px 9px 9px;border:1.5px solid var(--freeb);background:var(--free);cursor:pointer;font-size:.62rem;color:var(--ink);padding:0}
+.s.b{background:var(--book);border-color:var(--book);cursor:not-allowed;color:var(--mut)}
+.s.sel{background:var(--sel);border-color:var(--sel);color:#fff}
+.s:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));font-size:.88rem;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.bar button{border:0;background:var(--acc);color:#fff;border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left}th{background:var(--bg)}
+tfoot td{font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:420px;overflow:auto;font-size:.76rem}
+.hide{display:none}
+</style>
+</head>
+<body>
+<h1>LRC – Floor 1 Seat Map &amp; Inventory</h1>
+<p class="sub">Click a free seat to select it. Grey seats are demo “booked” seats. IDs follow <code>F1-Zone-Unit-Seat</code>.</p>
+<div class="tabs"><button id="t1" class="on">Seat map</button><button id="t2">Inventory</button><button id="t3">Data (JSON)</button></div>
+
+<section id="map"><div class="legend"><span><i></i>Free</span><span><i class="b"></i>Booked</span><span><i class="s"></i>Selected</span></div><div id="zones"></div></section>
+<section id="inv" class="hide"><div class="wrap"><table><thead><tr><th>Zone</th><th>Unit type</th><th>Units</th><th>Seats / unit</th><th>Total seats</th><th>ID range</th></tr></thead><tbody id="rows"></tbody><tfoot id="foot"></tfoot></table></div></section>
+<section id="dat" class="hide"><p class="sub">Hand this to Member 4 for the SQLite <code>seats</code> table (one row per seat).</p><button id="copy" class="tabs" style="all:unset"></button><div class="tabs"><button id="cp">Copy JSON</button></div><pre id="json"></pre></section>
+
+<div class="bar"><span id="sel">No seats selected</span><button id="clr">Clear</button></div>
+
+<script>
+// ===== EDIT HERE: counts come from observation; change n / s if something is off =====
+// p = unit prefix, l = label, n = number of units, s = seats per unit, k = unit kind
+var ZONES=[
+{id:'Z1',name:'Entrance – Left',note:'Just inside the gate, left side',g:[
+ {p:'T2',l:'2-seat tables (left)',n:5,s:2,k:'Table'},
+ {p:'T2',l:'2-seat tables (right end of corner)',n:5,s:2,k:'Table'},
+ {p:'T4',l:'Big 4-seat tables (centre)',n:2,s:4,k:'Table'},
+ {p:'PD',l:'Personal desks, joined (in front of gate)',n:1,s:4,k:'Desk block'}]},
+{id:'Z2',name:'Right Wing',note:'Right of the entrance',g:[
+ {p:'LT',l:'Long tables (4 rows × 2 joined)',n:8,s:4,k:'Long table'},
+ {p:'GD',l:'Group discussion rooms (behind tables)',n:2,s:8,k:'GD room'}]},
+{id:'Z3',name:'Left Wing',note:'Left of the right-wing tables and GD rooms',g:[
+ {p:'PD',l:'Personal desks, joined',n:4,s:4,k:'Desk block'},
+ {p:'LT',l:'Long tables (4 rows)',n:8,s:4,k:'Long table'},
+ {p:'SF',l:'Sofas (far left)',n:5,s:2,k:'Sofa'}]},
+{id:'Z4',name:'Centre',note:'Through the gate next to the GD rooms',g:[
+ {p:'LT',l:'Long tables, upper rows (2 rows × 2 joined)',n:4,s:4,k:'Long table'},
+ {p:'PD',l:'Small joined desks (centre)',n:2,s:4,k:'Desk block'},
+ {p:'LT',l:'Long tables, right rows (2 rows × 2 joined)',n:4,s:4,k:'Long table'},
+ {p:'SF',l:'Long joined sofas (behind right rows)',n:3,s:4,k:'Sofa'},
+ {p:'T2',l:'2-seat tables (front, 6–7 rows)',n:7,s:2,k:'Table'}]},
+{id:'Z5',name:'Centre – Right',note:'Right of the long sofas',g:[
+ {p:'T2',l:'2-seat tables (8–9)',n:9,s:2,k:'Table'}]},
+{id:'Z6',name:'Door-Left Lounge',note:'Far left of the door',g:[
+ {p:'SF',l:'4-seat personal sofas',n:2,s:4,k:'Sofa'},
+ {p:'PD',l:'Small joined desks',n:6,s:4,k:'Desk block'},
+ {p:'SF',l:'Open wooden cabins – 2-seat sofas',n:4,s:2,k:'Sofa'},
+ {p:'GD',l:'Group discussion rooms (behind cabins)',n:2,s:8,k:'GD room'},
+ {p:'LT',l:'Joined long tables (2 rows)',n:2,s:4,k:'Long table'},
+ {p:'SF',l:'2-seat sofas (in front)',n:4,s:2,k:'Sofa'}]}
+];
+// ======================================================================================
+var pad=function(x){return (x<10?'0':'')+x};
+var DATA=[],INV=[];
+ZONES.forEach(function(z){
+ var cnt={};z.units=[];
+ z.g.forEach(function(g){
+  var first=null,last=null,list=[];
+  for(var i=0;i<g.n;i++){
+   cnt[g.p]=(cnt[g.p]||0)+1;
+   var uid='F1-'+z.id+'-'+g.p+pad(cnt[g.p]);
+   if(!first)first=uid;last=uid;
+   var seats=[];
+   for(var k=1;k<=g.s;k++){var sid=uid+'-S'+k;seats.push(sid);
+    DATA.push({seat_id:sid,unit_id:uid,floor:'F1',zone:z.id,zone_name:z.name,unit_type:g.k,seats_in_unit:g.s})}
+   list.push({id:uid,seats:seats,short:g.p+pad(cnt[g.p])});
+  }
+  g.units=list;
+  INV.push({zone:z.id+' '+z.name,type:g.k+' – '+g.l,n:g.n,s:g.s,t:g.n*g.s,range:first+' → '+last});
+ });
+});
+function booked(id){var h=0;for(var i=0;i<id.length;i++)h=(h*31+id.charCodeAt(i))>>>0;return h%100<14}
+var sel={};
+var zEl=document.getElementById('zones');
+ZONES.forEach(function(z){
+ var tot=0;z.g.forEach(function(g){tot+=g.n*g.s});
+ var h='<div class="zone"><header><h2>'+z.id+' · '+z.name+'</h2><span>'+z.note+' · '+tot+' seats</span></header>';
+ z.g.forEach(function(g){
+  h+='<div class="grp">'+g.l+'</div><div class="units">';
+  g.units.forEach(function(u){
+   var cols=g.s>4?4:(g.s>2?2:g.s);
+   h+='<div class="unit"><small>'+u.short+'</small><div class="seats" style="grid-template-columns:repeat('+cols+',26px)">';
+   u.seats.forEach(function(s,i){var b=booked(s);
+    h+='<button class="s'+(b?' b':'')+'" data-id="'+s+'" title="'+s+(b?' (booked)':'')+'"'+(b?' disabled':'')+'>'+(i+1)+'</button>'});
+   h+='</div></div>';
+  });
+  h+='</div>';
+ });
+ zEl.insertAdjacentHTML('beforeend',h+'</div>');
+});
+function upd(){var k=Object.keys(sel);document.getElementById('sel').textContent=k.length?k.length+' selected: '+k.join(', '):'No seats selected'}
+zEl.addEventListener('click',function(e){var b=e.target.closest('.s');if(!b||b.disabled)return;
+ var id=b.dataset.id;if(sel[id]){delete sel[id];b.classList.remove('sel')}else{sel[id]=1;b.classList.add('sel')}upd()});
+document.getElementById('clr').onclick=function(){sel={};document.querySelectorAll('.s.sel').forEach(function(b){b.classList.remove('sel')});upd()};
+var tb='',T=0,U=0;
+INV.forEach(function(r){T+=r.t;U+=r.n;tb+='<tr><td>'+r.zone+'</td><td>'+r.type+'</td><td>'+r.n+'</td><td>'+r.s+'</td><td>'+r.t+'</td><td><code>'+r.range+'</code></td></tr>'});
+document.getElementById('rows').innerHTML=tb;
+document.getElementById('foot').innerHTML='<tr><td colspan="2">Floor 1 total</td><td>'+U+'</td><td></td><td>'+T+'</td><td></td></tr>';
+var js=JSON.stringify(DATA,null,1);
+document.getElementById('json').textContent=js;
+document.getElementById('cp').onclick=function(){var b=this;
+ function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy JSON'},1500)}
+ try{navigator.clipboard.writeText(js).then(ok,function(){var r=document.createRange();r.selectNodeContents(document.getElementById('json'));var s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(x){}};
+var tabs=[['t1','map'],['t2','inv'],['t3','dat']];
+tabs.forEach(function(t){document.getElementById(t[0]).onclick=function(){tabs.forEach(function(o){document.getElementById(o[0]).classList.toggle('on',o[0]===t[0]);document.getElementById(o[1]).classList.toggle('hide',o[1]!==t[1])})}});
+</script>
+</body>
+</html>
