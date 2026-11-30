@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirm Booking | LRC</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/project_css.css') }}">
+
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>LRC Seat Availability System</h1>
+        <p>Library Resource Centre - Seat Booking Portal</p>
+    </header>
+
+
+    <main class="container">
+
+        <!-- BOOKING SECTION -->
+
+        <section id="booking-page" class="booking-section">
+
+            <h2>Confirm Your Booking</h2>
+
+            <p>Review your selected seat and choose your booking time.</p>
+
+
+            <!-- BOOKING DETAILS -->
+
+            <div class="booking-details">
+
+                <p id="booking-floor"></p>
+
+                <p id="booking-seat"></p>
+
+            </div>
+
+
+            <!-- SELECT DATE -->
+
+            <div class="form-group">
+
+                <label for="booking-date">
+                    Select Date
+                </label>
+
+                <input
+                    type="date"
+                    id="booking-date"
+                    required
+                >
+
+            </div>
+
+
+            <!-- SELECT TIME SLOT -->
+
+            <div class="form-group">
+
+                <label for="time-slot">
+                    Select Time Slot
+                </label>
+
+                <select id="time-slot" required>
+
+                    <option value="">
+                        Select an Hour
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="floor-navigation">
+
+                <button
+                    type="button"
+                    id="back-home-from-booking"
+                    class="back-button"
+                >
+                    ← Back to Home
+                </button>
+
+
+                <button
+                    type="button"
+                    id="back-to-seats"
+                    class="back-button"
+                >
+                    ← Back to Seats
+                </button>
+
+
+                <button
+                    type="button"
+                    id="book-seat"
+                >
+                    Confirm Booking
+                </button>
+
+            </div>
+
+
+            <!-- BOOKING MESSAGE -->
+
+            <p id="booking-message" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
