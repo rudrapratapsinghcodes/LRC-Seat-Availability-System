@@ -1,0 +1,2648 @@
+[
+ {
+  "seat_id": "F1-Z1-T201-S1",
+  "unit_id": "F1-Z1-T201",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T201-S2",
+  "unit_id": "F1-Z1-T201",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T202-S1",
+  "unit_id": "F1-Z1-T202",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T202-S2",
+  "unit_id": "F1-Z1-T202",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T203-S1",
+  "unit_id": "F1-Z1-T203",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T203-S2",
+  "unit_id": "F1-Z1-T203",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T204-S1",
+  "unit_id": "F1-Z1-T204",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T204-S2",
+  "unit_id": "F1-Z1-T204",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T205-S1",
+  "unit_id": "F1-Z1-T205",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T205-S2",
+  "unit_id": "F1-Z1-T205",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T206-S1",
+  "unit_id": "F1-Z1-T206",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T206-S2",
+  "unit_id": "F1-Z1-T206",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T207-S1",
+  "unit_id": "F1-Z1-T207",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T207-S2",
+  "unit_id": "F1-Z1-T207",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T208-S1",
+  "unit_id": "F1-Z1-T208",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T208-S2",
+  "unit_id": "F1-Z1-T208",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T209-S1",
+  "unit_id": "F1-Z1-T209",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T209-S2",
+  "unit_id": "F1-Z1-T209",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T210-S1",
+  "unit_id": "F1-Z1-T210",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T210-S2",
+  "unit_id": "F1-Z1-T210",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z1-T401-S1",
+  "unit_id": "F1-Z1-T401",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T401-S2",
+  "unit_id": "F1-Z1-T401",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T401-S3",
+  "unit_id": "F1-Z1-T401",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T401-S4",
+  "unit_id": "F1-Z1-T401",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T402-S1",
+  "unit_id": "F1-Z1-T402",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T402-S2",
+  "unit_id": "F1-Z1-T402",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T402-S3",
+  "unit_id": "F1-Z1-T402",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-T402-S4",
+  "unit_id": "F1-Z1-T402",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-PD01-S1",
+  "unit_id": "F1-Z1-PD01",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-PD01-S2",
+  "unit_id": "F1-Z1-PD01",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-PD01-S3",
+  "unit_id": "F1-Z1-PD01",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z1-PD01-S4",
+  "unit_id": "F1-Z1-PD01",
+  "floor": "F1",
+  "zone": "Z1",
+  "zone_name": "Entrance – Left",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT01-S1",
+  "unit_id": "F1-Z2-LT01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT01-S2",
+  "unit_id": "F1-Z2-LT01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT01-S3",
+  "unit_id": "F1-Z2-LT01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT01-S4",
+  "unit_id": "F1-Z2-LT01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT02-S1",
+  "unit_id": "F1-Z2-LT02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT02-S2",
+  "unit_id": "F1-Z2-LT02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT02-S3",
+  "unit_id": "F1-Z2-LT02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT02-S4",
+  "unit_id": "F1-Z2-LT02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT03-S1",
+  "unit_id": "F1-Z2-LT03",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT03-S2",
+  "unit_id": "F1-Z2-LT03",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT03-S3",
+  "unit_id": "F1-Z2-LT03",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT03-S4",
+  "unit_id": "F1-Z2-LT03",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT04-S1",
+  "unit_id": "F1-Z2-LT04",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT04-S2",
+  "unit_id": "F1-Z2-LT04",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT04-S3",
+  "unit_id": "F1-Z2-LT04",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT04-S4",
+  "unit_id": "F1-Z2-LT04",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT05-S1",
+  "unit_id": "F1-Z2-LT05",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT05-S2",
+  "unit_id": "F1-Z2-LT05",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT05-S3",
+  "unit_id": "F1-Z2-LT05",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT05-S4",
+  "unit_id": "F1-Z2-LT05",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT06-S1",
+  "unit_id": "F1-Z2-LT06",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT06-S2",
+  "unit_id": "F1-Z2-LT06",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT06-S3",
+  "unit_id": "F1-Z2-LT06",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT06-S4",
+  "unit_id": "F1-Z2-LT06",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT07-S1",
+  "unit_id": "F1-Z2-LT07",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT07-S2",
+  "unit_id": "F1-Z2-LT07",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT07-S3",
+  "unit_id": "F1-Z2-LT07",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT07-S4",
+  "unit_id": "F1-Z2-LT07",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT08-S1",
+  "unit_id": "F1-Z2-LT08",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT08-S2",
+  "unit_id": "F1-Z2-LT08",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT08-S3",
+  "unit_id": "F1-Z2-LT08",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-LT08-S4",
+  "unit_id": "F1-Z2-LT08",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S1",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S2",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S3",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S4",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S5",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S6",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S7",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD01-S8",
+  "unit_id": "F1-Z2-GD01",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S1",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S2",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S3",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S4",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S5",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S6",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S7",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z2-GD02-S8",
+  "unit_id": "F1-Z2-GD02",
+  "floor": "F1",
+  "zone": "Z2",
+  "zone_name": "Right Wing",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z3-PD01-S1",
+  "unit_id": "F1-Z3-PD01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD01-S2",
+  "unit_id": "F1-Z3-PD01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD01-S3",
+  "unit_id": "F1-Z3-PD01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD01-S4",
+  "unit_id": "F1-Z3-PD01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD02-S1",
+  "unit_id": "F1-Z3-PD02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD02-S2",
+  "unit_id": "F1-Z3-PD02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD02-S3",
+  "unit_id": "F1-Z3-PD02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD02-S4",
+  "unit_id": "F1-Z3-PD02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD03-S1",
+  "unit_id": "F1-Z3-PD03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD03-S2",
+  "unit_id": "F1-Z3-PD03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD03-S3",
+  "unit_id": "F1-Z3-PD03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD03-S4",
+  "unit_id": "F1-Z3-PD03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD04-S1",
+  "unit_id": "F1-Z3-PD04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD04-S2",
+  "unit_id": "F1-Z3-PD04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD04-S3",
+  "unit_id": "F1-Z3-PD04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-PD04-S4",
+  "unit_id": "F1-Z3-PD04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT01-S1",
+  "unit_id": "F1-Z3-LT01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT01-S2",
+  "unit_id": "F1-Z3-LT01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT01-S3",
+  "unit_id": "F1-Z3-LT01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT01-S4",
+  "unit_id": "F1-Z3-LT01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT02-S1",
+  "unit_id": "F1-Z3-LT02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT02-S2",
+  "unit_id": "F1-Z3-LT02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT02-S3",
+  "unit_id": "F1-Z3-LT02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT02-S4",
+  "unit_id": "F1-Z3-LT02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT03-S1",
+  "unit_id": "F1-Z3-LT03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT03-S2",
+  "unit_id": "F1-Z3-LT03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT03-S3",
+  "unit_id": "F1-Z3-LT03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT03-S4",
+  "unit_id": "F1-Z3-LT03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT04-S1",
+  "unit_id": "F1-Z3-LT04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT04-S2",
+  "unit_id": "F1-Z3-LT04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT04-S3",
+  "unit_id": "F1-Z3-LT04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT04-S4",
+  "unit_id": "F1-Z3-LT04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT05-S1",
+  "unit_id": "F1-Z3-LT05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT05-S2",
+  "unit_id": "F1-Z3-LT05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT05-S3",
+  "unit_id": "F1-Z3-LT05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT05-S4",
+  "unit_id": "F1-Z3-LT05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT06-S1",
+  "unit_id": "F1-Z3-LT06",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT06-S2",
+  "unit_id": "F1-Z3-LT06",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT06-S3",
+  "unit_id": "F1-Z3-LT06",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT06-S4",
+  "unit_id": "F1-Z3-LT06",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT07-S1",
+  "unit_id": "F1-Z3-LT07",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT07-S2",
+  "unit_id": "F1-Z3-LT07",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT07-S3",
+  "unit_id": "F1-Z3-LT07",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT07-S4",
+  "unit_id": "F1-Z3-LT07",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT08-S1",
+  "unit_id": "F1-Z3-LT08",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT08-S2",
+  "unit_id": "F1-Z3-LT08",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT08-S3",
+  "unit_id": "F1-Z3-LT08",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-LT08-S4",
+  "unit_id": "F1-Z3-LT08",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z3-SF01-S1",
+  "unit_id": "F1-Z3-SF01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF01-S2",
+  "unit_id": "F1-Z3-SF01",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF02-S1",
+  "unit_id": "F1-Z3-SF02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF02-S2",
+  "unit_id": "F1-Z3-SF02",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF03-S1",
+  "unit_id": "F1-Z3-SF03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF03-S2",
+  "unit_id": "F1-Z3-SF03",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF04-S1",
+  "unit_id": "F1-Z3-SF04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF04-S2",
+  "unit_id": "F1-Z3-SF04",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF05-S1",
+  "unit_id": "F1-Z3-SF05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z3-SF05-S2",
+  "unit_id": "F1-Z3-SF05",
+  "floor": "F1",
+  "zone": "Z3",
+  "zone_name": "Left Wing",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-LT01-S1",
+  "unit_id": "F1-Z4-LT01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT01-S2",
+  "unit_id": "F1-Z4-LT01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT01-S3",
+  "unit_id": "F1-Z4-LT01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT01-S4",
+  "unit_id": "F1-Z4-LT01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT02-S1",
+  "unit_id": "F1-Z4-LT02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT02-S2",
+  "unit_id": "F1-Z4-LT02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT02-S3",
+  "unit_id": "F1-Z4-LT02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT02-S4",
+  "unit_id": "F1-Z4-LT02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT03-S1",
+  "unit_id": "F1-Z4-LT03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT03-S2",
+  "unit_id": "F1-Z4-LT03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT03-S3",
+  "unit_id": "F1-Z4-LT03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT03-S4",
+  "unit_id": "F1-Z4-LT03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT04-S1",
+  "unit_id": "F1-Z4-LT04",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT04-S2",
+  "unit_id": "F1-Z4-LT04",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT04-S3",
+  "unit_id": "F1-Z4-LT04",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT04-S4",
+  "unit_id": "F1-Z4-LT04",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD01-S1",
+  "unit_id": "F1-Z4-PD01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD01-S2",
+  "unit_id": "F1-Z4-PD01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD01-S3",
+  "unit_id": "F1-Z4-PD01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD01-S4",
+  "unit_id": "F1-Z4-PD01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD02-S1",
+  "unit_id": "F1-Z4-PD02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD02-S2",
+  "unit_id": "F1-Z4-PD02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD02-S3",
+  "unit_id": "F1-Z4-PD02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-PD02-S4",
+  "unit_id": "F1-Z4-PD02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT05-S1",
+  "unit_id": "F1-Z4-LT05",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT05-S2",
+  "unit_id": "F1-Z4-LT05",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT05-S3",
+  "unit_id": "F1-Z4-LT05",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT05-S4",
+  "unit_id": "F1-Z4-LT05",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT06-S1",
+  "unit_id": "F1-Z4-LT06",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT06-S2",
+  "unit_id": "F1-Z4-LT06",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT06-S3",
+  "unit_id": "F1-Z4-LT06",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT06-S4",
+  "unit_id": "F1-Z4-LT06",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT07-S1",
+  "unit_id": "F1-Z4-LT07",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT07-S2",
+  "unit_id": "F1-Z4-LT07",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT07-S3",
+  "unit_id": "F1-Z4-LT07",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT07-S4",
+  "unit_id": "F1-Z4-LT07",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT08-S1",
+  "unit_id": "F1-Z4-LT08",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT08-S2",
+  "unit_id": "F1-Z4-LT08",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT08-S3",
+  "unit_id": "F1-Z4-LT08",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-LT08-S4",
+  "unit_id": "F1-Z4-LT08",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF01-S1",
+  "unit_id": "F1-Z4-SF01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF01-S2",
+  "unit_id": "F1-Z4-SF01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF01-S3",
+  "unit_id": "F1-Z4-SF01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF01-S4",
+  "unit_id": "F1-Z4-SF01",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF02-S1",
+  "unit_id": "F1-Z4-SF02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF02-S2",
+  "unit_id": "F1-Z4-SF02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF02-S3",
+  "unit_id": "F1-Z4-SF02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF02-S4",
+  "unit_id": "F1-Z4-SF02",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF03-S1",
+  "unit_id": "F1-Z4-SF03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF03-S2",
+  "unit_id": "F1-Z4-SF03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF03-S3",
+  "unit_id": "F1-Z4-SF03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-SF03-S4",
+  "unit_id": "F1-Z4-SF03",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z4-T201-S1",
+  "unit_id": "F1-Z4-T201",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T201-S2",
+  "unit_id": "F1-Z4-T201",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T202-S1",
+  "unit_id": "F1-Z4-T202",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T202-S2",
+  "unit_id": "F1-Z4-T202",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T203-S1",
+  "unit_id": "F1-Z4-T203",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T203-S2",
+  "unit_id": "F1-Z4-T203",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T204-S1",
+  "unit_id": "F1-Z4-T204",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T204-S2",
+  "unit_id": "F1-Z4-T204",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T205-S1",
+  "unit_id": "F1-Z4-T205",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T205-S2",
+  "unit_id": "F1-Z4-T205",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T206-S1",
+  "unit_id": "F1-Z4-T206",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T206-S2",
+  "unit_id": "F1-Z4-T206",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T207-S1",
+  "unit_id": "F1-Z4-T207",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z4-T207-S2",
+  "unit_id": "F1-Z4-T207",
+  "floor": "F1",
+  "zone": "Z4",
+  "zone_name": "Centre",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T201-S1",
+  "unit_id": "F1-Z5-T201",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T201-S2",
+  "unit_id": "F1-Z5-T201",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T202-S1",
+  "unit_id": "F1-Z5-T202",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T202-S2",
+  "unit_id": "F1-Z5-T202",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T203-S1",
+  "unit_id": "F1-Z5-T203",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T203-S2",
+  "unit_id": "F1-Z5-T203",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T204-S1",
+  "unit_id": "F1-Z5-T204",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T204-S2",
+  "unit_id": "F1-Z5-T204",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T205-S1",
+  "unit_id": "F1-Z5-T205",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T205-S2",
+  "unit_id": "F1-Z5-T205",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T206-S1",
+  "unit_id": "F1-Z5-T206",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T206-S2",
+  "unit_id": "F1-Z5-T206",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T207-S1",
+  "unit_id": "F1-Z5-T207",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T207-S2",
+  "unit_id": "F1-Z5-T207",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T208-S1",
+  "unit_id": "F1-Z5-T208",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T208-S2",
+  "unit_id": "F1-Z5-T208",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T209-S1",
+  "unit_id": "F1-Z5-T209",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z5-T209-S2",
+  "unit_id": "F1-Z5-T209",
+  "floor": "F1",
+  "zone": "Z5",
+  "zone_name": "Centre – Right",
+  "unit_type": "Table",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF01-S1",
+  "unit_id": "F1-Z6-SF01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF01-S2",
+  "unit_id": "F1-Z6-SF01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF01-S3",
+  "unit_id": "F1-Z6-SF01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF01-S4",
+  "unit_id": "F1-Z6-SF01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF02-S1",
+  "unit_id": "F1-Z6-SF02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF02-S2",
+  "unit_id": "F1-Z6-SF02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF02-S3",
+  "unit_id": "F1-Z6-SF02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF02-S4",
+  "unit_id": "F1-Z6-SF02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD01-S1",
+  "unit_id": "F1-Z6-PD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD01-S2",
+  "unit_id": "F1-Z6-PD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD01-S3",
+  "unit_id": "F1-Z6-PD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD01-S4",
+  "unit_id": "F1-Z6-PD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD02-S1",
+  "unit_id": "F1-Z6-PD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD02-S2",
+  "unit_id": "F1-Z6-PD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD02-S3",
+  "unit_id": "F1-Z6-PD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD02-S4",
+  "unit_id": "F1-Z6-PD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD03-S1",
+  "unit_id": "F1-Z6-PD03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD03-S2",
+  "unit_id": "F1-Z6-PD03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD03-S3",
+  "unit_id": "F1-Z6-PD03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD03-S4",
+  "unit_id": "F1-Z6-PD03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD04-S1",
+  "unit_id": "F1-Z6-PD04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD04-S2",
+  "unit_id": "F1-Z6-PD04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD04-S3",
+  "unit_id": "F1-Z6-PD04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD04-S4",
+  "unit_id": "F1-Z6-PD04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD05-S1",
+  "unit_id": "F1-Z6-PD05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD05-S2",
+  "unit_id": "F1-Z6-PD05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD05-S3",
+  "unit_id": "F1-Z6-PD05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD05-S4",
+  "unit_id": "F1-Z6-PD05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD06-S1",
+  "unit_id": "F1-Z6-PD06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD06-S2",
+  "unit_id": "F1-Z6-PD06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD06-S3",
+  "unit_id": "F1-Z6-PD06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-PD06-S4",
+  "unit_id": "F1-Z6-PD06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Desk block",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF03-S1",
+  "unit_id": "F1-Z6-SF03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF03-S2",
+  "unit_id": "F1-Z6-SF03",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF04-S1",
+  "unit_id": "F1-Z6-SF04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF04-S2",
+  "unit_id": "F1-Z6-SF04",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF05-S1",
+  "unit_id": "F1-Z6-SF05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF05-S2",
+  "unit_id": "F1-Z6-SF05",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF06-S1",
+  "unit_id": "F1-Z6-SF06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF06-S2",
+  "unit_id": "F1-Z6-SF06",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S1",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S2",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S3",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S4",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S5",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S6",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S7",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD01-S8",
+  "unit_id": "F1-Z6-GD01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S1",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S2",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S3",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S4",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S5",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S6",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S7",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-GD02-S8",
+  "unit_id": "F1-Z6-GD02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "GD room",
+  "seats_in_unit": 8
+ },
+ {
+  "seat_id": "F1-Z6-LT01-S1",
+  "unit_id": "F1-Z6-LT01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT01-S2",
+  "unit_id": "F1-Z6-LT01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT01-S3",
+  "unit_id": "F1-Z6-LT01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT01-S4",
+  "unit_id": "F1-Z6-LT01",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT02-S1",
+  "unit_id": "F1-Z6-LT02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT02-S2",
+  "unit_id": "F1-Z6-LT02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT02-S3",
+  "unit_id": "F1-Z6-LT02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-LT02-S4",
+  "unit_id": "F1-Z6-LT02",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Long table",
+  "seats_in_unit": 4
+ },
+ {
+  "seat_id": "F1-Z6-SF07-S1",
+  "unit_id": "F1-Z6-SF07",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF07-S2",
+  "unit_id": "F1-Z6-SF07",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF08-S1",
+  "unit_id": "F1-Z6-SF08",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF08-S2",
+  "unit_id": "F1-Z6-SF08",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF09-S1",
+  "unit_id": "F1-Z6-SF09",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF09-S2",
+  "unit_id": "F1-Z6-SF09",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF10-S1",
+  "unit_id": "F1-Z6-SF10",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ },
+ {
+  "seat_id": "F1-Z6-SF10-S2",
+  "unit_id": "F1-Z6-SF10",
+  "floor": "F1",
+  "zone": "Z6",
+  "zone_name": "Door-Left Lounge",
+  "unit_type": "Sofa",
+  "seats_in_unit": 2
+ }
+]
