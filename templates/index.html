@@ -1,10 +1,168 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>LRC Seat Availability</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LRC Seat Availability System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/project_css.css') }}">
+
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
 </head>
+
 <body>
-    <h1>LRC Seat Availability System</h1>
-    <p>Our website is running successfully!</p>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>LRC Seat Availability System</h1>
+        <p>Library Resource Centre - Seat Booking Portal</p>
+    </header>
+
+
+    <main class="container">
+
+        <!-- STUDENT LOGIN -->
+
+        <section class="login-section" id="login-section">
+
+            <h2>Student Login</h2>
+
+            <p>Enter your student details to access the LRC portal.</p>
+
+            <form id="login-form">
+
+                <div class="form-group">
+
+                    <label for="student-name">Student Name</label>
+
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="student_name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="enrollment-id">Enrollment ID</label>
+
+                    <input
+                        type="text"
+                        id="enrollment-id"
+                        name="enrollment_id"
+                        placeholder="Enter your enrollment ID"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- WELCOME SECTION -->
+
+        <section id="welcome-section" style="display: none;">
+
+            <h2>
+                Welcome, <span id="welcome-name"></span>!
+            </h2>
+
+            <p>You are now logged in to the LRC portal.</p>
+
+            <button type="button" id="logout-button">
+                Logout
+            </button>
+
+        </section>
+
+
+        <!-- HOMEPAGE -->
+
+        <div id="home-page" style="display: none;">
+
+            <!-- FLOOR SELECTION -->
+
+            <section class="floor-section">
+
+                <h2>Select Floor</h2>
+
+                <p>Choose your preferred floor to find a study seat.</p>
+
+                <button type="button" id="select-floor">
+                    Select Floor
+                </button>
+
+            </section>
+
+
+            <!-- VIEW SEATS -->
+
+            <section class="Seat-Selection">
+
+                <h2>View Seats</h2>
+
+                <div class="Seat-info">
+
+                    <span class="availability">Available</span>
+
+                    <span class="booked">Booked</span>
+
+                </div>
+
+                <button type="button" id="view-seats">
+                    View Available Seats
+                </button>
+
+            </section>
+
+
+            <!-- BOOKING -->
+
+            <section class="booking-section">
+
+                <h2>Confirm Booking</h2>
+
+                <p>Select your seat, date and fixed hourly time slot.</p>
+
+                <button type="button" id="confirm-booking">
+                    Continue to Booking
+                </button>
+
+            </section>
+
+
+            <!-- MY BOOKINGS -->
+
+            <section class="history-section">
+
+                <h2>My Bookings</h2>
+
+                <p>View your library seat reservations.</p>
+
+                <button type="button" id="my-bookings">
+                    View My Bookings
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
 </body>
 </html>
