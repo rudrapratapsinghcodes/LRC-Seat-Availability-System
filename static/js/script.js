@@ -1080,3 +1080,34 @@ if (backToFloor) {
     });
 
 }
+
+
+// ==========================================
+// 20. BACK BUTTON NAVIGATION
+// ==========================================
+
+// Back to Home buttons
+const backHomeButtons = [
+    document.getElementById("back-home"),
+    document.getElementById("back-home-from-seats"),
+    document.getElementById("back-home-from-booking"),
+    document.getElementById("back-from-bookings")
+];
+
+backHomeButtons.forEach(function(button) {
+    if (button) {
+        button.addEventListener("click", function() {
+            window.location.href = "/";
+        });
+    }
+});
+
+// Back to Floor button
+const backToFloorButton =
+    document.getElementById("back-to-floor");
+
+if (backToFloorButton) {
+    backToFloorButton.addEventListener("click", function() {
+        window.location.href = "/floors";
+    });
+}
